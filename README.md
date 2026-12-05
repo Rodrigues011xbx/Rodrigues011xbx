@@ -13,7 +13,7 @@
     </td>
     <td width="2%"></td>
     <td width="36%" valign="top">
-      <img src="anime.gif" width="100%" alt="Gin Ichimaru saying goodbye" />
+      <img src="anime.gif?v=2" width="100%" alt="Gin Ichimaru saying goodbye" />
     </td>
   </tr>
 </table>
@@ -109,7 +109,7 @@
 
 <br/>
 
-<img src="gif-cat.gif" width="120" alt="A cat with glasses typing on a laptop" />
+<img src="gif-cat.gif?v=2" width="120" alt="A cat with glasses typing on a laptop" />
 <br/>
 <sub><samp>cat.exe --status: still compiling</samp></sub>
 
