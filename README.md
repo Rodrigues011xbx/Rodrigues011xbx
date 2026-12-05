@@ -105,7 +105,7 @@
 
 <br/>
 
-<img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake-mono.svg" />
+<img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake-mono.svg?v=2" />
 
 <br/>
 
