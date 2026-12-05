@@ -1,40 +1,25 @@
 <div align="center">
 
-<img src="profile-banner.svg?v=6" width="100%" alt="Gabriel Rodrigues — Full Stack Developer, Cloud and DevOps" />
-
-<br/>
-
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="54%" valign="top">
-      <img src="about-card.svg?v=4" width="100%" alt="About Gabriel — building things that matter" />
-    </td>
-    <td width="2%"></td>
-    <td width="44%" valign="top">
-      <img src="mission-card.svg?v=4" width="100%" alt="Mission — mastering cloud and backend systems" />
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<table width="100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-    <td width="62%" valign="top">
-      <img src="academy-card.svg?v=4" width="100%" alt="Academy — Systems Development at IFAL and PIBIC Jr research" />
-    </td>
-    <td width="3%"></td>
-    <td width="35%" valign="top">
-      <img src="habits-card.svg?v=4" width="100%" alt="Daily habits — coding, reading, research and cloud operations" />
-    </td>
-  </tr>
-</table>
+<img src="profile-banner.svg?v=10" width="100%" alt="Gabriel Rodrigues — Full Stack Developer, Cloud and DevOps" />
 
 </div>
 
----
+## 🧑‍💻 About Me
 
-### <samp>$ cat tech-stack.json</samp>
+<img src="about-card.svg?v=10" width="100%" alt="About Gabriel Rodrigues — full stack developer from Maceió" />
+
+## 🔗 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-rodrigues-364a142a2/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigues011xbx)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+5582994142487)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielrodrigues.dev01@gmail.com)
+
+</div>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -51,61 +36,47 @@
 
 </div>
 
----
-
-### <samp>$ gh stats --user Rodrigues011xbx</samp>
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="100%" src="stats-card.svg" alt="GitHub statistics: commits, pull requests, issues, contributions, repositories and followers" />
-
-<br/>
-
-<img width="100%" src="activity-card.svg" alt="Contribution calendar for the last year" />
+<img width="100%" src="analytics-profile.svg" alt="Contributions, public repos and profile summary" />
 
 </div>
 
----
-
-### <samp>$ ls ~/projects</samp>
-
-<table width="100%" border="0" cellspacing="0" cellpadding="8">
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td width="36%" valign="middle">
-      <img src="AMO-project.jpeg" width="100%" alt="Alagoas no Mapa da OBI" />
+    <td width="49%" valign="top">
+      <img src="analytics-languages.svg" width="100%" alt="Top languages by repository" />
     </td>
-    <td width="64%" valign="middle">
-      <h3>Alagoas no Mapa da OBI</h3>
-      <p>PIBIC Jr. research project bringing Alagoas onto the map of the
-      <b>Brazilian Olympiad in Informatics</b> — studying how students from the
-      state get into computing competitions, and what helps them go further.</p>
-      <p><code>research</code> · <code>education</code> · <code>algorithms</code></p>
+    <td width="2%"></td>
+    <td width="49%" valign="top">
+      <img src="analytics-commits.svg" width="100%" alt="Contributions per month" />
     </td>
   </tr>
 </table>
 
+<br/>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="49%" valign="top">
+      <img src="analytics-stats.svg" width="100%" alt="Total contributions, commits, pull requests, issues and repositories" />
+    </td>
+    <td width="2%"></td>
+    <td width="49%" valign="top">
+      <img src="analytics-contributions.svg" width="100%" alt="Top languages by commit" />
+    </td>
+  </tr>
+</table>
+
+## 🏆 Achievements
+
+<img src="achievements.svg?v=10" width="100%" alt="Pull Shark x2, Galaxy Brain, Pair Extraordinaire, YOLO and Quickdraw" />
+
 ---
 
-### <samp>$ contact --list</samp>
-
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-rodrigues-364a142a2/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+5582994142487)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielrodrigues.dev01@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigues011xbx)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="gif-cat.gif" width="150" alt="A cat with glasses typing on a laptop" />
-<br/>
-<sub><samp>cat.exe --status: still compiling</samp></sub>
-
-<br/><br/>
 
 *"Build things that matter."*
 
@@ -119,6 +90,12 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rodrigues011xbx&color=22D3EE&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="gif-cat.gif" width="120" alt="A cat with glasses typing on a laptop" />
+<br/>
+<sub><samp>cat.exe --status: still compiling</samp></sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Rodrigues011xbx&color=A371F7&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 </div>

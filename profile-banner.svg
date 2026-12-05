@@ -1,141 +1,98 @@
-<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bannerTitle">
-  <title id="bannerTitle">Gabriel Rodrigues — Full Stack Developer, Cloud and DevOps</title>
-
+<svg width="1000" height="280" viewBox="0 0 1000 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+  <title id="t">Gabriel Rodrigues — Full Stack Developer, Cloud and DevOps</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#060A13"/>
-      <stop offset="0.55" stop-color="#0A1120"/>
-      <stop offset="1" stop-color="#0C0A1A"/>
+      <stop offset="0" stop-color="#07060F"/>
+      <stop offset="0.5" stop-color="#100A20"/>
+      <stop offset="1" stop-color="#0A1020"/>
     </linearGradient>
-    <radialGradient id="auroraCyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#A371F7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="auroraViolet" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#A855F7" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+    <radialGradient id="g3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F778BA" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F778BA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.38" stop-color="#E0F7FF"/>
-      <stop offset="0.62" stop-color="#A5F3FC"/>
-      <stop offset="0.82" stop-color="#C4B5FD"/>
-      <stop offset="1" stop-color="#FFFFFF"/>
-      <animate attributeName="x1" values="-0.8;1" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;1.8" dur="7s" repeatCount="indefinite"/>
+      <stop offset="0.65" stop-color="#F5F0FF"/>
+      <stop offset="1" stop-color="#D8B4FE"/>
     </linearGradient>
-    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="0.5" stop-color="#818CF8"/>
-      <stop offset="1" stop-color="#C084FC"/>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A371F7"/>
+      <stop offset="0.55" stop-color="#58A6FF"/>
+      <stop offset="1" stop-color="#F778BA"/>
     </linearGradient>
-    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A371F7"/>
+      <stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
-      <path d="M38 0H0V38" stroke="#94A3B8" stroke-opacity="0.055" fill="none"/>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#C9D1D9" stroke-opacity="0.045" fill="none"/>
     </pattern>
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="55"/>
+    <filter id="blur" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="60"/>
     </filter>
-    <clipPath id="frame">
-      <rect width="1000" height="320" rx="16"/>
-    </clipPath>
+    <clipPath id="frame"><rect width="1000" height="280" rx="12"/></clipPath>
     <style><![CDATA[
-      .blink { animation: blink 1.1s steps(1, end) infinite; }
-      @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
-      .shimmer { animation: shimmer 4.5s ease-in-out infinite; }
-      @keyframes shimmer {
-        0%, 100% { opacity: 0.35; }
-        50%      { opacity: 0.9; }
-      }
-      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50%      { opacity: 0.25; }
-      }
-      .float { animation: float 6s ease-in-out infinite; }
-      @keyframes float {
-        0%, 100% { transform: translateY(0); }
-        50%      { transform: translateY(-6px); }
-      }
+      .float { animation: float 9s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translate(0,0); } 50% { transform: translate(0,-10px); } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
     ]]></style>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="1000" height="320" fill="url(#bg)"/>
-    <rect width="1000" height="320" fill="url(#grid)"/>
-
-    <!-- Aurora -->
-    <g filter="url(#soft)">
-      <ellipse cx="150" cy="40" rx="260" ry="130" fill="url(#auroraCyan)">
-        <animateTransform attributeName="transform" type="translate" values="0 0; 70 40; 0 0" dur="16s" repeatCount="indefinite"/>
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <rect width="1000" height="280" fill="url(#grid)"/>
+    <g filter="url(#blur)">
+      <ellipse cx="120" cy="20" rx="300" ry="150" fill="url(#g1)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 60 25; 0 0" dur="18s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="900" cy="300" rx="280" ry="150" fill="url(#auroraViolet)">
-        <animateTransform attributeName="transform" type="translate" values="0 0; -60 -40; 0 0" dur="19s" repeatCount="indefinite"/>
+      <ellipse cx="880" cy="270" rx="300" ry="160" fill="url(#g2)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -50 -20; 0 0" dur="22s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="560" cy="180" rx="180" ry="110" fill="url(#auroraCyan)" opacity="0.35">
-        <animateTransform attributeName="transform" type="translate" values="0 0; -40 30; 0 0" dur="13s" repeatCount="indefinite"/>
+      <ellipse cx="640" cy="40" rx="200" ry="120" fill="url(#g3)">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -40 30; 0 0" dur="15s" repeatCount="indefinite"/>
       </ellipse>
     </g>
 
-    <!-- Scan line -->
-    <rect y="34" width="1000" height="1.4" fill="url(#scan)">
-      <animate attributeName="y" values="34;300;34" dur="9s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- Window chrome -->
-    <rect width="1000" height="34" fill="#080D18" fill-opacity="0.82"/>
-    <circle cx="22" cy="17" r="5" fill="#FF5F57"/>
-    <circle cx="40" cy="17" r="5" fill="#FEBC2E"/>
-    <circle cx="58" cy="17" r="5" fill="#28C840"/>
-    <text x="82" y="21.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#8B98AC">gabriel@dev — ~/profile</text>
-    <text x="978" y="21.5" text-anchor="end" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" fill="#5B6b82">zsh</text>
-    <line x1="0" y1="34" x2="1000" y2="34" stroke="#94A3B8" stroke-opacity="0.12"/>
-
-    <!-- Left column -->
-    <text x="48" y="82" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#7C8AA0">$ whoami</text>
-
-    <text x="46" y="150" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="64" font-weight="800" letter-spacing="-1.8" fill="url(#nameGrad)">Gabriel Rodrigues</text>
-
-    <text x="48" y="186" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="19" font-weight="600" fill="#E7EEF9">Full Stack Developer</text>
-    <circle cx="242" cy="180" r="2.5" fill="#5B6b82"/>
-    <text x="256" y="186" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="19" font-weight="500" fill="#93A1B5">Cloud &amp; DevOps</text>
-
-    <text x="48" y="224" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="13.5" fill="url(#ringGrad)">turning complex problems into simple products<tspan class="blink" fill="#22D3EE">▍</tspan></text>
-    <rect class="shimmer" x="48" y="233" width="360" height="1.5" rx="0.75" fill="url(#scan)"/>
-
-    <!-- Status pills -->
+    <circle cx="872" cy="96" r="74" stroke="url(#ring)" stroke-opacity="0.28" fill="none"/>
+    <circle cx="872" cy="96" r="56" stroke="#C9D1D9" stroke-opacity="0.08" fill="none" stroke-dasharray="2 8"/>
     <g>
-      <rect x="48" y="250" width="110" height="30" rx="15" fill="#34D399" fill-opacity="0.08" stroke="#34D399" stroke-opacity="0.35"/>
-      <circle class="pulse" cx="66" cy="265" r="4" fill="#34D399"/>
-      <text x="78" y="269.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#6EE7B7">ONLINE</text>
+      <circle cx="872" cy="22" r="3.6" fill="#A371F7"/>
+      <circle cx="946" cy="96" r="2.6" fill="#58A6FF"/>
+      <circle cx="872" cy="170" r="2.2" fill="#F778BA"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 872 96" to="360 872 96" dur="26s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="872" cy="96" r="2.4" fill="#A371F7" fill-opacity="0.6"/>
 
-      <rect x="168" y="250" width="150" height="30" rx="15" fill="#22D3EE" fill-opacity="0.07" stroke="#22D3EE" stroke-opacity="0.32"/>
-      <text x="243" y="269.5" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#7DD3FC">OPEN TO WORK</text>
+    <text x="48" y="66" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="3.4" fill="#A371F7">FULL STACK DEVELOPER</text>
+    <rect x="48" y="80" width="46" height="2" rx="1" fill="url(#line)"/>
 
-      <rect x="328" y="250" width="196" height="30" rx="15" fill="#A855F7" fill-opacity="0.07" stroke="#A855F7" stroke-opacity="0.32"/>
-      <text x="426" y="269.5" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#D8B4FE">CLOUD &amp; DEVOPS</text>
+    <text x="46" y="146" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="url(#name)">Gabriel Rodrigues</text>
+
+    <text x="48" y="178" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" fill="#C9D1D9">Cloud &amp; DevOps <tspan fill="#6E7681">·</tspan> UI/UX <tspan fill="#6E7681">·</tspan> Open Source</text>
+
+    <g font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5">
+      <rect x="48" y="200" width="92" height="26" rx="6" fill="#A371F7" fill-opacity="0.08" stroke="#A371F7" stroke-opacity="0.35"/>
+      <text x="94" y="217" text-anchor="middle" fill="#D8B4FE">TypeScript</text>
+      <rect x="148" y="200" width="66" height="26" rx="6" fill="#58A6FF" fill-opacity="0.08" stroke="#58A6FF" stroke-opacity="0.32"/>
+      <text x="181" y="217" text-anchor="middle" fill="#79C0FF">React</text>
+      <rect x="222" y="200" width="82" height="26" rx="6" fill="#3FB950" fill-opacity="0.07" stroke="#3FB950" stroke-opacity="0.3"/>
+      <text x="263" y="217" text-anchor="middle" fill="#7EE787">Node.js</text>
+      <rect x="312" y="200" width="62" height="26" rx="6" fill="#FFA657" fill-opacity="0.08" stroke="#FFA657" stroke-opacity="0.32"/>
+      <text x="343" y="217" text-anchor="middle" fill="#FFA657">AWS</text>
     </g>
 
-    <!-- Accent line -->
-    <rect x="48" y="298" width="72" height="3" rx="1.5" fill="url(#ringGrad)"/>
+    <text x="48" y="252" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10" fill="#6E7681">github.com/Rodrigues011xbx  ·  Maceió, AL  ·  UTC-03:00</text>
 
-    <!-- Right monogram -->
-    <g class="float">
-      <circle cx="852" cy="166" r="80" fill="#0B1220" fill-opacity="0.75" stroke="url(#ringGrad)" stroke-opacity="0.75" stroke-width="1.4"/>
-      <circle cx="852" cy="166" r="68" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-dasharray="2 9"/>
-      <circle cx="852" cy="86" r="4.5" fill="#22D3EE">
-        <animateTransform attributeName="transform" type="rotate" from="0 852 166" to="360 852 166" dur="14s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="852" cy="86" r="3" fill="#C084FC" opacity="0.9">
-        <animateTransform attributeName="transform" type="rotate" from="180 852 166" to="540 852 166" dur="20s" repeatCount="indefinite"/>
-      </circle>
-      <text x="852" y="184" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="url(#nameGrad)">GR</text>
-    </g>
   </g>
 
-  <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.16"/>
+  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="12" fill="none" stroke="#30363D"/>
 </svg>
