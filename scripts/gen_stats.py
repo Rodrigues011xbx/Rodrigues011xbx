@@ -25,26 +25,15 @@ API = "https://api.github.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = dt.timezone(dt.timedelta(hours=-3))
 
-BG = "#0D1117"
-PANEL = "#0D1117"
-BORDER = "#30363D"
-TEXT = "#C9D1D9"
-MUTED = "#8B949E"
-PURPLE = "#A371F7"
-PURPLE_DIM = "#8957E5"
-GREEN = "#7EE787"
-BLUE = "#79C0FF"
-ORANGE = "#FFA657"
+BG = "#0A0A0A"
+PANEL = "#101010"
+BORDER = "#2A2A2A"
+TEXT = "#F5F5F5"
+MUTED = "#8C8C8C"
+ACCENT = "#FFFFFF"
+ACCENT_DIM = "#9A9A9A"
+GRAYS = ["#FFFFFF", "#D4D4D4", "#A8A8A8", "#7A7A7A", "#565656", "#3A3A3A"]
 
-LANG_COLORS = {
-    "JavaScript": "#F1E05A", "TypeScript": "#3178C6", "HTML": "#E34C26",
-    "CSS": "#563D7C", "Python": "#3572A5", "Java": "#B07219", "PHP": "#4F5D95",
-    "C#": "#178600", "C++": "#F34B7D", "C": "#555555", "Shell": "#89E051",
-    "Vue": "#41B883", "Dart": "#00B4AB", "Kotlin": "#A97BFF", "Go": "#00ADD8",
-    "Ruby": "#701516", "Swift": "#F05138", "SQL": "#E38C00", "Lua": "#000080",
-    "Jupyter Notebook": "#DA5B0B", "EJS": "#A91E50", "Handlebars": "#F7931E",
-    "SCSS": "#C6538C", "Dockerfile": "#384D54", "HCL": "#844FBA",
-}
 
 HEAD = """<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
   <title id="t">{title}</title>
@@ -190,7 +179,7 @@ def card_open(w: int, h: int, title: str) -> str:
 
 def card_title(x: int, y: int, text: str) -> str:
     return (
-        f'  <circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{PURPLE}" fill-opacity="0.18" stroke="{PURPLE}" stroke-opacity="0.65"/>\n'
+        f'  <circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{ACCENT}" fill-opacity="0.18" stroke="{ACCENT}" stroke-opacity="0.65"/>\n'
         f'  <text x="{x + 18}" y="{y}" font-family="{FONT}" font-size="14.5" font-weight="600" fill="{TEXT}">{esc(text)}</text>\n'
     )
 
@@ -238,9 +227,9 @@ def top_items(data: dict, limit: int = 6):
     items = sorted(data.items(), key=lambda kv: kv[1], reverse=True)
     head = items[:limit]
     rest = sum(v for _, v in items[limit:])
-    parts = [(name, value, LANG_COLORS.get(name, "#8B949E")) for name, value in head]
+    parts = [(name, value, GRAYS[i % len(GRAYS)]) for i, (name, value) in enumerate(head)]
     if rest:
-        parts.append(("Other", rest, "#484F58"))
+        parts.append(("Other", rest, "#4A4A4A"))
     return parts, total
 
 
@@ -265,18 +254,18 @@ def card_profile(d: dict) -> str:
     ]
     for i, (kind, text) in enumerate(rows):
         y = 84 + i * 34
-        out.append(f'  <circle cx="32" cy="{y - 4}" r="8" fill="{PURPLE}" fill-opacity="0.10" stroke="{PURPLE}" stroke-opacity="0.35"/>\n')
+        out.append(f'  <circle cx="32" cy="{y - 4}" r="8" fill="{ACCENT}" fill-opacity="0.10" stroke="{ACCENT}" stroke-opacity="0.35"/>\n')
         if kind == "contribution":
-            out.append(f'  <path d="M28 {y - 8} v8 M28 {y - 8} h6" stroke="{PURPLE}" stroke-width="1.4" stroke-linecap="round"/>\n')
-            out.append(f'  <circle cx="28" cy="{y}" r="2" fill="{PURPLE}"/>\n')
+            out.append(f'  <path d="M28 {y - 8} v8 M28 {y - 8} h6" stroke="{ACCENT}" stroke-width="1.4" stroke-linecap="round"/>\n')
+            out.append(f'  <circle cx="28" cy="{y}" r="2" fill="{ACCENT}"/>\n')
         elif kind == "repo":
-            out.append(f'  <path d="M27 {y - 9} h7 a2 2 0 0 1 2 2 v12 h-9 z" stroke="{PURPLE}" stroke-width="1.2" fill="none"/>\n')
+            out.append(f'  <path d="M27 {y - 9} h7 a2 2 0 0 1 2 2 v12 h-9 z" stroke="{ACCENT}" stroke-width="1.2" fill="none"/>\n')
         elif kind == "clock":
-            out.append(f'  <circle cx="28" cy="{y - 4}" r="5" stroke="{PURPLE}" stroke-width="1.2" fill="none"/>\n')
-            out.append(f'  <path d="M28 {y - 7} v3 h2.5" stroke="{PURPLE}" stroke-width="1.2" stroke-linecap="round"/>\n')
+            out.append(f'  <circle cx="28" cy="{y - 4}" r="5" stroke="{ACCENT}" stroke-width="1.2" fill="none"/>\n')
+            out.append(f'  <path d="M28 {y - 7} v3 h2.5" stroke="{ACCENT}" stroke-width="1.2" stroke-linecap="round"/>\n')
         else:
-            out.append(f'  <rect x="24" y="{y - 9}" width="9" height="7" rx="1" stroke="{PURPLE}" stroke-width="1.1" fill="none"/>\n')
-            out.append(f'  <path d="M24 {y - 9} l4.5 3.5 l4.5 -3.5" stroke="{PURPLE}" stroke-width="1.1" fill="none"/>\n')
+            out.append(f'  <rect x="24" y="{y - 9}" width="9" height="7" rx="1" stroke="{ACCENT}" stroke-width="1.1" fill="none"/>\n')
+            out.append(f'  <path d="M24 {y - 9} l4.5 3.5 l4.5 -3.5" stroke="{ACCENT}" stroke-width="1.1" fill="none"/>\n')
         out.append(
             f'  <text x="48" y="{y}" font-family="{FONT}" font-size="12.5" fill="{TEXT}">{esc(text)}</text>\n'
         )
@@ -309,7 +298,7 @@ def card_profile(d: dict) -> str:
             path += f" C {cx:.2f} {pts[i - 1][1]:.2f}, {cx:.2f} {pts[i][1]:.2f}, {pts[i][0]:.2f} {pts[i][1]:.2f}"
         area = path + f" L {pts[-1][0]:.2f} {y1} Z"
         out.append(f'  <path d="{area}" fill="url(#areaGrad)"/>\n')
-        out.append(f'  <path d="{path}" stroke="{PURPLE}" stroke-width="1.8" fill="none"/>\n')
+        out.append(f'  <path d="{path}" stroke="{ACCENT}" stroke-width="1.8" fill="none"/>\n')
 
         last_month = None
         for i, day in enumerate(d["days"]):
@@ -329,8 +318,8 @@ def card_profile(d: dict) -> str:
     out.append(
         '  <defs>\n'
         '    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">\n'
-        f'      <stop offset="0" stop-color="{PURPLE}" stop-opacity="0.55"/>\n'
-        f'      <stop offset="1" stop-color="{PURPLE}" stop-opacity="0.02"/>\n'
+        f'      <stop offset="0" stop-color="{ACCENT}" stop-opacity="0.55"/>\n'
+        f'      <stop offset="1" stop-color="{ACCENT}" stop-opacity="0.02"/>\n'
         '    </linearGradient>\n'
         '  </defs>\n'
     )
@@ -383,7 +372,7 @@ def card_months(d: dict) -> str:
     for i, value in enumerate(values):
         bh = 0 if top == 0 else (value / top) * (y1 - y0)
         x = x0 + i * slot_w + (slot_w - bar_w) / 2
-        color = PURPLE if value == peak else PURPLE_DIM
+        color = ACCENT if value == peak else ACCENT_DIM
         out.append(
             f'  <rect x="{x:.1f}" y="{y1 - bh:.1f}" width="{bar_w:.1f}" height="{max(bh, value and 1.5):.1f}" '
             f'rx="2" fill="{color}" fill-opacity="{0.95 if value == peak else 0.7}"/>\n'
@@ -402,7 +391,7 @@ def card_months(d: dict) -> str:
 def icon_star(x: float, y: float) -> str:
     return (
         f'  <path d="M{x} {y - 7} l2.1 4.3 4.7 .7 -3.4 3.3 .8 4.7 -4.2 -2.2 -4.2 2.2 .8 -4.7 -3.4 -3.3 4.7 -.7 z" '
-        f'fill="none" stroke="{PURPLE}" stroke-width="1.2" stroke-linejoin="round"/>\n'
+        f'fill="none" stroke="{ACCENT}" stroke-width="1.2" stroke-linejoin="round"/>\n'
     )
 
 
@@ -421,25 +410,25 @@ def card_stats(d: dict) -> str:
     for i, (kind, label, value) in enumerate(rows):
         y = 82 + i * 42
         if kind == "pulse":
-            out.append(f'  <path d="M24 {y - 3} h4 l2.5 -6 l4 12 l2.5 -6 h5" fill="none" stroke="{PURPLE}" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>\n')
+            out.append(f'  <path d="M24 {y - 3} h4 l2.5 -6 l4 12 l2.5 -6 h5" fill="none" stroke="{ACCENT}" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>\n')
         elif kind == "commit":
-            out.append(f'  <circle cx="32" cy="{y - 4}" r="6" fill="none" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <circle cx="32" cy="{y - 4}" r="2" fill="{PURPLE}"/>\n')
+            out.append(f'  <circle cx="32" cy="{y - 4}" r="6" fill="none" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <circle cx="32" cy="{y - 4}" r="2" fill="{ACCENT}"/>\n')
         elif kind == "pr":
-            out.append(f'  <circle cx="28" cy="{y - 8}" r="2.6" fill="none" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <circle cx="28" cy="{y}" r="2.6" fill="none" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <path d="M28 {y - 5} v2" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <path d="M36 {y - 6} h2 a3 3 0 0 1 3 3 v1" stroke="{PURPLE}" stroke-width="1.2" fill="none"/>\n')
+            out.append(f'  <circle cx="28" cy="{y - 8}" r="2.6" fill="none" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <circle cx="28" cy="{y}" r="2.6" fill="none" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <path d="M28 {y - 5} v2" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <path d="M36 {y - 6} h2 a3 3 0 0 1 3 3 v1" stroke="{ACCENT}" stroke-width="1.2" fill="none"/>\n')
         elif kind == "issue":
-            out.append(f'  <circle cx="32" cy="{y - 4}" r="6" fill="none" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <circle cx="32" cy="{y - 4}" r="1.6" fill="{PURPLE}"/>\n')
+            out.append(f'  <circle cx="32" cy="{y - 4}" r="6" fill="none" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <circle cx="32" cy="{y - 4}" r="1.6" fill="{ACCENT}"/>\n')
         else:
-            out.append(f'  <path d="M27 {y - 10} h9 a2 2 0 0 1 2 2 v13 h-11 z" fill="none" stroke="{PURPLE}" stroke-width="1.2"/>\n')
-            out.append(f'  <path d="M30 {y - 7} h5 M30 {y - 4} h5" stroke="{PURPLE}" stroke-width="1.1"/>\n')
+            out.append(f'  <path d="M27 {y - 10} h9 a2 2 0 0 1 2 2 v13 h-11 z" fill="none" stroke="{ACCENT}" stroke-width="1.2"/>\n')
+            out.append(f'  <path d="M30 {y - 7} h5 M30 {y - 4} h5" stroke="{ACCENT}" stroke-width="1.1"/>\n')
 
         out.append(f'  <text x="54" y="{y}" font-family="{FONT}" font-size="13" fill="{TEXT}">{esc(label)}</text>\n')
         out.append(
-            f'  <text x="462" y="{y}" text-anchor="end" font-family="{MONO}" font-size="14" font-weight="700" fill="{PURPLE}">{short(value)}</text>\n'
+            f'  <text x="462" y="{y}" text-anchor="end" font-family="{MONO}" font-size="14" font-weight="700" fill="{ACCENT}">{short(value)}</text>\n'
         )
 
     out.append("</svg>\n")

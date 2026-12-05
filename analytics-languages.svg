@@ -1,30 +1,30 @@
 <svg width="490" height="340" viewBox="0 0 490 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
   <title id="t">Top languages by repo</title>
-  <rect x="0.75" y="0.75" width="488" height="338" rx="8" fill="#0D1117" stroke="#30363D"/>
-  <circle cx="29" cy="34" r="5" fill="#A371F7" fill-opacity="0.18" stroke="#A371F7" stroke-opacity="0.65"/>
-  <text x="42" y="38" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="600" fill="#C9D1D9">Top Languages by Repo</text>
-  <path d="M 150.00 112.00 A 78 78 0 0 1 162.95 266.92" stroke="#E34C26" stroke-width="26" fill="none"/>
-  <path d="M 162.14 267.05 A 78 78 0 0 1 75.97 214.57" stroke="#F1E05A" stroke-width="26" fill="none"/>
-  <path d="M 75.72 213.79 A 78 78 0 0 1 86.41 144.83" stroke="#563D7C" stroke-width="26" fill="none"/>
-  <path d="M 86.89 144.17 A 78 78 0 0 1 124.84 116.17" stroke="#3178C6" stroke-width="26" fill="none"/>
-  <path d="M 125.61 115.91 A 78 78 0 0 1 143.73 112.25" stroke="#3572A5" stroke-width="26" fill="none"/>
-  <path d="M 144.55 112.19 A 78 78 0 0 1 149.18 112.00" stroke="#A91E50" stroke-width="26" fill="none"/>
-  <rect x="252" y="101" width="10" height="10" rx="2" fill="#E34C26"/>
-  <text x="270" y="110" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">HTML</text>
-  <text x="466" y="110" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">47.5%</text>
-  <rect x="252" y="131" width="10" height="10" rx="2" fill="#F1E05A"/>
-  <text x="270" y="140" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">JavaScript</text>
-  <text x="466" y="140" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">22.6%</text>
-  <rect x="252" y="161" width="10" height="10" rx="2" fill="#563D7C"/>
-  <text x="270" y="170" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">CSS</text>
-  <text x="466" y="170" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">14.9%</text>
-  <rect x="252" y="191" width="10" height="10" rx="2" fill="#3178C6"/>
-  <text x="270" y="200" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">TypeScript</text>
-  <text x="466" y="200" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">9.9%</text>
-  <rect x="252" y="221" width="10" height="10" rx="2" fill="#3572A5"/>
-  <text x="270" y="230" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">Python</text>
-  <text x="466" y="230" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">3.9%</text>
-  <rect x="252" y="251" width="10" height="10" rx="2" fill="#A91E50"/>
-  <text x="270" y="260" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#C9D1D9">EJS</text>
-  <text x="466" y="260" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8B949E">1.1%</text>
+  <rect x="0.75" y="0.75" width="488" height="338" rx="8" fill="#0A0A0A" stroke="#2A2A2A"/>
+  <circle cx="29" cy="34" r="5" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.65"/>
+  <text x="42" y="38" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="600" fill="#F5F5F5">Top Languages by Repo</text>
+  <path d="M 150.00 112.00 A 78 78 0 0 1 162.95 266.92" stroke="#FFFFFF" stroke-width="26" fill="none"/>
+  <path d="M 162.14 267.05 A 78 78 0 0 1 75.97 214.57" stroke="#D4D4D4" stroke-width="26" fill="none"/>
+  <path d="M 75.72 213.79 A 78 78 0 0 1 86.41 144.83" stroke="#A8A8A8" stroke-width="26" fill="none"/>
+  <path d="M 86.89 144.17 A 78 78 0 0 1 124.84 116.17" stroke="#7A7A7A" stroke-width="26" fill="none"/>
+  <path d="M 125.61 115.91 A 78 78 0 0 1 143.73 112.25" stroke="#565656" stroke-width="26" fill="none"/>
+  <path d="M 144.55 112.19 A 78 78 0 0 1 149.18 112.00" stroke="#3A3A3A" stroke-width="26" fill="none"/>
+  <rect x="252" y="101" width="10" height="10" rx="2" fill="#FFFFFF"/>
+  <text x="270" y="110" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">HTML</text>
+  <text x="466" y="110" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">47.5%</text>
+  <rect x="252" y="131" width="10" height="10" rx="2" fill="#D4D4D4"/>
+  <text x="270" y="140" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">JavaScript</text>
+  <text x="466" y="140" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">22.6%</text>
+  <rect x="252" y="161" width="10" height="10" rx="2" fill="#A8A8A8"/>
+  <text x="270" y="170" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">CSS</text>
+  <text x="466" y="170" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">14.9%</text>
+  <rect x="252" y="191" width="10" height="10" rx="2" fill="#7A7A7A"/>
+  <text x="270" y="200" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">TypeScript</text>
+  <text x="466" y="200" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">9.9%</text>
+  <rect x="252" y="221" width="10" height="10" rx="2" fill="#565656"/>
+  <text x="270" y="230" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">Python</text>
+  <text x="466" y="230" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">3.9%</text>
+  <rect x="252" y="251" width="10" height="10" rx="2" fill="#3A3A3A"/>
+  <text x="270" y="260" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">EJS</text>
+  <text x="466" y="260" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">1.1%</text>
 </svg>

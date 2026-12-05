@@ -2,49 +2,43 @@
   <title id="t">Gabriel Rodrigues — Full Stack Developer, Cloud and DevOps</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07060F"/>
-      <stop offset="0.5" stop-color="#100A20"/>
-      <stop offset="1" stop-color="#0A1020"/>
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.5" stop-color="#0B0B0B"/>
+      <stop offset="1" stop-color="#000000"/>
     </linearGradient>
     <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#A371F7" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#58A6FF" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="g3" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#F778BA" stop-opacity="0.28"/>
-      <stop offset="1" stop-color="#F778BA" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.65" stop-color="#F5F0FF"/>
-      <stop offset="1" stop-color="#D8B4FE"/>
+      <stop offset="0.7" stop-color="#F0F0F0"/>
+      <stop offset="1" stop-color="#B4B4B4"/>
     </linearGradient>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#A371F7"/>
-      <stop offset="0.55" stop-color="#58A6FF"/>
-      <stop offset="1" stop-color="#F778BA"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="0.55" stop-color="#8C8C8C" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.25"/>
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A371F7"/>
-      <stop offset="1" stop-color="#A371F7" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
-      <path d="M34 0H0V34" stroke="#C9D1D9" stroke-opacity="0.045" fill="none"/>
+      <path d="M34 0H0V34" stroke="#FFFFFF" stroke-opacity="0.04" fill="none"/>
     </pattern>
     <filter id="blur" x="-70%" y="-70%" width="240%" height="240%">
       <feGaussianBlur stdDeviation="60"/>
     </filter>
     <clipPath id="frame"><rect width="1000" height="280" rx="12"/></clipPath>
-    <style><![CDATA[
-      .float { animation: float 9s ease-in-out infinite; }
-      @keyframes float { 0%,100% { transform: translate(0,0); } 50% { transform: translate(0,-10px); } }
-      .pulse { animation: pulse 2.4s ease-in-out infinite; }
-      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
-    ]]></style>
   </defs>
 
   <g clip-path="url(#frame)">
@@ -62,37 +56,36 @@
       </ellipse>
     </g>
 
-    <circle cx="872" cy="96" r="74" stroke="url(#ring)" stroke-opacity="0.28" fill="none"/>
-    <circle cx="872" cy="96" r="56" stroke="#C9D1D9" stroke-opacity="0.08" fill="none" stroke-dasharray="2 8"/>
+    <circle cx="872" cy="96" r="74" stroke="url(#ring)" stroke-opacity="0.3" fill="none"/>
+    <circle cx="872" cy="96" r="56" stroke="#FFFFFF" stroke-opacity="0.07" fill="none" stroke-dasharray="2 8"/>
     <g>
-      <circle cx="872" cy="22" r="3.6" fill="#A371F7"/>
-      <circle cx="946" cy="96" r="2.6" fill="#58A6FF"/>
-      <circle cx="872" cy="170" r="2.2" fill="#F778BA"/>
+      <circle cx="872" cy="22" r="3.6" fill="#FFFFFF"/>
+      <circle cx="946" cy="96" r="2.6" fill="#BFBFBF"/>
+      <circle cx="872" cy="170" r="2.2" fill="#7A7A7A"/>
       <animateTransform attributeName="transform" type="rotate" from="0 872 96" to="360 872 96" dur="26s" repeatCount="indefinite"/>
     </g>
-    <circle cx="872" cy="96" r="2.4" fill="#A371F7" fill-opacity="0.6"/>
+    <circle cx="872" cy="96" r="2.4" fill="#FFFFFF" fill-opacity="0.6"/>
 
-    <text x="48" y="66" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="3.4" fill="#A371F7">FULL STACK DEVELOPER</text>
+    <text x="48" y="66" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="3.4" fill="#9A9A9A">FULL STACK DEVELOPER</text>
     <rect x="48" y="80" width="46" height="2" rx="1" fill="url(#line)"/>
 
     <text x="46" y="146" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="54" font-weight="800" letter-spacing="-1.6" fill="url(#name)">Gabriel Rodrigues</text>
 
-    <text x="48" y="178" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" fill="#C9D1D9">Cloud &amp; DevOps <tspan fill="#6E7681">·</tspan> UI/UX <tspan fill="#6E7681">·</tspan> Open Source</text>
+    <text x="48" y="178" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="15" fill="#B4B4B4">Cloud &amp; DevOps <tspan fill="#5C5C5C">·</tspan> UI/UX <tspan fill="#5C5C5C">·</tspan> Open Source</text>
 
     <g font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5">
-      <rect x="48" y="200" width="92" height="26" rx="6" fill="#A371F7" fill-opacity="0.08" stroke="#A371F7" stroke-opacity="0.35"/>
-      <text x="94" y="217" text-anchor="middle" fill="#D8B4FE">TypeScript</text>
-      <rect x="148" y="200" width="66" height="26" rx="6" fill="#58A6FF" fill-opacity="0.08" stroke="#58A6FF" stroke-opacity="0.32"/>
-      <text x="181" y="217" text-anchor="middle" fill="#79C0FF">React</text>
-      <rect x="222" y="200" width="82" height="26" rx="6" fill="#3FB950" fill-opacity="0.07" stroke="#3FB950" stroke-opacity="0.3"/>
-      <text x="263" y="217" text-anchor="middle" fill="#7EE787">Node.js</text>
-      <rect x="312" y="200" width="62" height="26" rx="6" fill="#FFA657" fill-opacity="0.08" stroke="#FFA657" stroke-opacity="0.32"/>
-      <text x="343" y="217" text-anchor="middle" fill="#FFA657">AWS</text>
+      <rect x="48" y="200" width="92" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="94" y="217" text-anchor="middle" fill="#E5E5E5">TypeScript</text>
+      <rect x="148" y="200" width="66" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="181" y="217" text-anchor="middle" fill="#E5E5E5">React</text>
+      <rect x="222" y="200" width="82" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="263" y="217" text-anchor="middle" fill="#E5E5E5">Node.js</text>
+      <rect x="312" y="200" width="62" height="26" rx="6" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.18"/>
+      <text x="343" y="217" text-anchor="middle" fill="#E5E5E5">AWS</text>
     </g>
 
-    <text x="48" y="252" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10" fill="#6E7681">github.com/Rodrigues011xbx  ·  Maceió, AL  ·  UTC-03:00</text>
-
+    <text x="48" y="252" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10" fill="#5C5C5C">github.com/Rodrigues011xbx  ·  Maceió, AL  ·  UTC-03:00</text>
   </g>
 
-  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="12" fill="none" stroke="#30363D"/>
+  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="12" fill="none" stroke="#2A2A2A"/>
 </svg>
