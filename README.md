@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-rodrigues-364a142a2/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-rodrigues-calixto-364a142a2/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rodrigues011xbx)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+5582994142487)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielrodrigues.dev01@gmail.com)
@@ -82,11 +82,7 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake.svg" />
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Rodrigues011xbx/Rodrigues011xbx/output/github-contribution-grid-snake-dark.svg" />
 
 <br/>
 
