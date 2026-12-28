@@ -27,12 +27,12 @@
   <text x="286.6" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Jul</text>
   <rect x="309.8" y="245.6" width="18.9" height="32.4" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="319.2" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Aug</text>
-  <rect x="342.4" y="72.8" width="18.9" height="205.2" rx="2" fill="#FFFFFF" fill-opacity="0.95"/>
+  <rect x="342.4" y="62.0" width="18.9" height="216.0" rx="2" fill="#FFFFFF" fill-opacity="0.95"/>
   <text x="351.8" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Sep</text>
-  <rect x="375.0" y="234.8" width="18.9" height="43.2" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
+  <rect x="375.0" y="206.0" width="18.9" height="72.0" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="384.5" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Oct</text>
   <rect x="407.6" y="270.8" width="18.9" height="7.2" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="417.1" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Nov</text>
-  <rect x="440.2" y="249.2" width="18.9" height="28.8" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
+  <rect x="440.2" y="234.8" width="18.9" height="43.2" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="449.7" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Dec</text>
 </svg>
