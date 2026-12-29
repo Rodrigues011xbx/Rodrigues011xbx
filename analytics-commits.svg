@@ -33,6 +33,6 @@
   <text x="384.5" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Oct</text>
   <rect x="407.6" y="270.8" width="18.9" height="7.2" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="417.1" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Nov</text>
-  <rect x="440.2" y="234.8" width="18.9" height="43.2" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
+  <rect x="440.2" y="220.4" width="18.9" height="57.6" rx="2" fill="#9A9A9A" fill-opacity="0.7"/>
   <text x="449.7" y="295" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="9" fill="#8C8C8C">Dec</text>
 </svg>
