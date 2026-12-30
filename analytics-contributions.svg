@@ -3,24 +3,24 @@
   <rect x="0.75" y="0.75" width="488" height="298" rx="8" fill="#0A0A0A" stroke="#2A2A2A"/>
   <circle cx="29" cy="34" r="5" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.65"/>
   <text x="42" y="38" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="14.5" font-weight="600" fill="#F5F5F5">Top Languages by Commit</text>
-  <path d="M 140.00 102.00 A 70 70 0 0 1 172.22 234.14" stroke="#FFFFFF" stroke-width="24" fill="none"/>
-  <path d="M 171.57 234.48 A 70 70 0 0 1 87.02 217.75" stroke="#D4D4D4" stroke-width="24" fill="none"/>
-  <path d="M 86.54 217.19 A 70 70 0 0 1 74.42 147.53" stroke="#A8A8A8" stroke-width="24" fill="none"/>
-  <path d="M 74.68 146.84 A 70 70 0 0 1 99.78 114.71" stroke="#7A7A7A" stroke-width="24" fill="none"/>
-  <path d="M 100.38 114.29 A 70 70 0 0 1 139.27 102.00" stroke="#565656" stroke-width="24" fill="none"/>
+  <path d="M 140.00 102.00 A 70 70 0 0 1 168.21 236.06" stroke="#FFFFFF" stroke-width="24" fill="none"/>
+  <path d="M 167.54 236.35 A 70 70 0 0 1 88.38 219.27" stroke="#D4D4D4" stroke-width="24" fill="none"/>
+  <path d="M 87.88 218.73 A 70 70 0 0 1 72.24 154.42" stroke="#A8A8A8" stroke-width="24" fill="none"/>
+  <path d="M 72.43 153.71 A 70 70 0 0 1 102.20 113.08" stroke="#7A7A7A" stroke-width="24" fill="none"/>
+  <path d="M 102.82 112.69 A 70 70 0 0 1 139.27 102.00" stroke="#565656" stroke-width="24" fill="none"/>
   <rect x="252" y="83" width="10" height="10" rx="2" fill="#FFFFFF"/>
   <text x="270" y="92" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">TypeScript</text>
-  <text x="466" y="92" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">42.6%</text>
+  <text x="466" y="92" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">43.6%</text>
   <rect x="252" y="111" width="10" height="10" rx="2" fill="#D4D4D4"/>
   <text x="270" y="120" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">HTML</text>
-  <text x="466" y="120" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">21.3%</text>
+  <text x="466" y="120" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">19.8%</text>
   <rect x="252" y="139" width="10" height="10" rx="2" fill="#A8A8A8"/>
   <text x="270" y="148" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">Python</text>
-  <text x="466" y="148" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">17.0%</text>
+  <text x="466" y="148" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">15.8%</text>
   <rect x="252" y="167" width="10" height="10" rx="2" fill="#7A7A7A"/>
   <text x="270" y="176" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">Vue</text>
-  <text x="466" y="176" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">9.6%</text>
+  <text x="466" y="176" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">11.9%</text>
   <rect x="252" y="195" width="10" height="10" rx="2" fill="#565656"/>
   <text x="270" y="204" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#F5F5F5">JavaScript</text>
-  <text x="466" y="204" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">9.6%</text>
+  <text x="466" y="204" text-anchor="end" font-family="Inter,'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12" fill="#8C8C8C">8.9%</text>
 </svg>
